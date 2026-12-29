@@ -7,7 +7,19 @@ import Footer from "@/components/Footer";
 import { CV_DATA, SITE_URL } from "@/lib/constant";
 
 export default function Home() {
-  const allSkills = CV_DATA.skills.flatMap((group) => group.items);
+  const coreTopics = [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Science",
+    "Generative AI",
+    "Large Language Models",
+    "Retrieval-Augmented Generation",
+    "Web Development",
+    "Full-Stack Development",
+  ];
+  const allSkills = Array.from(
+    new Set([...coreTopics, ...CV_DATA.skills.flatMap((group) => group.items)])
+  );
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -22,6 +34,10 @@ export default function Home() {
         url: SITE_URL,
         image: `${SITE_URL}/hero_photo.png`,
         email: CV_DATA.contact.email,
+        nationality: {
+          "@type": "Country",
+          name: "Indonesia",
+        },
         address: {
           "@type": "PostalAddress",
           addressLocality: "Purbalingga",

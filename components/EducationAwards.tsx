@@ -88,9 +88,9 @@ export default function EducationAwards() {
             ))}
 
             <div className="pt-2 pb-2">
-              <h4 className="text-[9px] sm:text-[10px] font-bold text-gold/40 uppercase tracking-[0.3em] font-mono">
+              <h3 className="text-[9px] sm:text-[10px] font-bold text-gold/40 uppercase tracking-[0.3em] font-mono">
                 Continuing Training...
-              </h4>
+              </h3>
             </div>
 
             {continuingEducation.map((item, idx) => (
@@ -106,9 +106,9 @@ export default function EducationAwards() {
                 <div className="space-y-2">
                   <div className="flex flex-col sm:flex-row justify-between items-start gap-2">
                     <div>
-                      <h4 className="text-base sm:text-lg font-bold text-white/80 group">
+                      <h3 className="text-base sm:text-lg font-bold text-white/80 group">
                         {item.title}
-                      </h4>
+                      </h3>
                       <p className="text-gold/80 text-[10px] sm:text-xs font-medium">
                         {item.provider}
                       </p>
@@ -134,7 +134,7 @@ export default function EducationAwards() {
           </h2>
 
           <div className="glass-opulent rounded-4xl sm:rounded-[2.5rem] border border-gold/10 p-6 sm:p-8 space-y-6 relative overflow-hidden">
-            <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('/marble-texture.png')] bg-cover grayscale" />
+            <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('/marble-texture.webp')] bg-cover grayscale" />
 
             <div className="flex items-center justify-between mb-5">
               <div className="flex items-center gap-2">
@@ -148,6 +148,7 @@ export default function EducationAwards() {
               <div className="flex items-center gap-3 sm:gap-4">
                 <button
                   onClick={prevCert}
+                  aria-label="Previous certifications"
                   className="p-1.5 sm:p-2 rounded-full bg-white/5 border border-white/5 hover:border-gold/30 active:border-gold/30 hover:bg-gold/5 active:bg-gold/5 transition-all text-white/30 hover:text-gold active:text-gold"
                 >
                   <ChevronLeft size={14} />
@@ -162,6 +163,7 @@ export default function EducationAwards() {
                 </div>
                 <button
                   onClick={nextCert}
+                  aria-label="Next certifications"
                   className="p-1.5 sm:p-2 rounded-full bg-white/5 border border-white/5 hover:border-gold/30 active:border-gold/30 hover:bg-gold/5 active:bg-gold/5 transition-all text-white/30 hover:text-gold active:text-gold"
                 >
                   <ChevronRight size={14} />
@@ -193,9 +195,9 @@ export default function EducationAwards() {
                           <BookOpen size={18} />
                         </div>
                         <div>
-                          <h4 className="text-sm sm:text-base font-bold text-white group-hover:text-gold transition-colors leading-snug line-clamp-1">
+                          <h3 className="text-sm sm:text-base font-bold text-white group-hover:text-gold transition-colors leading-snug line-clamp-1">
                             {cert.title}
-                          </h4>
+                          </h3>
                           <p className="text-white/30 text-[10px] sm:text-xs mt-1">
                             {cert.issuer} • {cert.year}
                           </p>
@@ -240,9 +242,9 @@ export default function EducationAwards() {
                           <Award size={18} />
                         </div>
                         <div>
-                          <h4 className="text-sm sm:text-base font-bold text-white group-hover:text-gold transition-colors leading-snug line-clamp-2">
+                          <h3 className="text-sm sm:text-base font-bold text-white group-hover:text-gold transition-colors leading-snug line-clamp-2">
                             {award.title}
-                          </h4>
+                          </h3>
                           <p className="text-white/30 text-[10px] sm:text-xs mt-1">
                             {award.issuer} • {award.year}
                           </p>

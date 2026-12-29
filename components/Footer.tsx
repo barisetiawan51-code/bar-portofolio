@@ -27,6 +27,8 @@ export default function Footer() {
               whileHover={{ y: -3, color: "#d4af37" }}
               href={CV_DATA.contact.github}
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Imam Bari Setiawan GitHub Profile"
               className="text-white/40 transition-colors"
             >
               <FaGithub size={22} />
@@ -35,6 +37,8 @@ export default function Footer() {
               whileHover={{ y: -3, color: "#d4af37" }}
               href={CV_DATA.contact.linkedin}
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Imam Bari Setiawan LinkedIn Profile"
               className="text-white/40 transition-colors"
             >
               <FaLinkedinIn size={22} />
@@ -42,6 +46,7 @@ export default function Footer() {
             <motion.a
               whileHover={{ y: -3, color: "#d4af37" }}
               href={`mailto:${CV_DATA.contact.email}`}
+              aria-label="Email Imam Bari Setiawan"
               className="text-white/40 transition-colors"
             >
               <IoMailOutline size={24} />

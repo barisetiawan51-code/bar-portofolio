@@ -43,8 +43,10 @@ export default function Navbar() {
   return (
     <>
       {/* Top Navbar */}
-      <nav
-        className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-500 ${
+      <header>
+        <nav
+          aria-label="Primary Navigation"
+          className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-500 ${
           scrolled
             ? "bg-background/80 backdrop-blur-lg py-3 lg:py-4 shadow-2xl"
             : "bg-transparent py-5 lg:py-6"
@@ -85,13 +87,15 @@ export default function Navbar() {
           <div className="md:hidden">
             <a
               href={`mailto:${CV_DATA.contact.email}`}
+              aria-label="Contact Imam Bari Setiawan via Email"
               className="flex items-center justify-center w-9 h-9 rounded-full border border-gold/20 glass-opulent text-gold hover:text-white hover:border-gold/50 transition-all active:scale-90"
             >
               <Mail size={16} />
             </a>
           </div>
         </div>
-      </nav>
+        </nav>
+      </header>
 
       {/* Mobile Floating Dock */}
       <div className="md:hidden fixed bottom-8 left-0 right-0 z-50 flex justify-center px-6 pointer-events-none">
@@ -114,6 +118,7 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
+                aria-label={link.name}
                 className="relative group flex flex-col items-center"
               >
                 <motion.div

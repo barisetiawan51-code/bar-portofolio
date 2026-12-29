@@ -31,14 +31,16 @@ function ProjectCard({ project, index }: { project: ProjectType; index: number }
       className="group relative glass-opulent rounded-3xl border border-gold/10 transition-all duration-500 hover:border-gold/30 h-full flex flex-col overflow-visible"
     >
       {/* Background Texture matching Skills */}
-      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('/marble-texture.png')] bg-cover grayscale" />
+      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('/marble-texture.webp')] bg-cover grayscale" />
 
       {/* Image Section */}
       <div className="relative h-56 w-full overflow-hidden shrink-0 rounded-t-3xl">
         <div className="absolute inset-0 bg-white/5" />
         <img 
           src={project.image} 
-          alt={project.title} 
+          alt={`${project.title} — ${project.focus} by ${CV_DATA.name}`}
+          loading="lazy"
+          decoding="async"
           className="object-cover w-full h-full opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" 
         />
         <div className="absolute inset-0 bg-linear-to-t from-background via-background/60 to-transparent" />

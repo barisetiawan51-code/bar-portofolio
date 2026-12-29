@@ -17,9 +17,9 @@ const outfit = Outfit({
   display: "swap",
 });
 
-const SEO_TITLE = `${CV_DATA.name} — ${CV_DATA.title} | Bar. Portofolio`;
+const SEO_TITLE = `${CV_DATA.name} | ${CV_DATA.title}`;
 const SEO_DESCRIPTION =
-  "Portfolio of Imam Bari Setiawan (Bar.), a Data Scientist & Full-Stack Developer specializing in Machine Learning, Generative AI (RAG), Python, Next.js, and TypeScript.";
+  "Imam Bari Setiawan is a Data Scientist and Full-Stack Developer from Indonesia specializing in Artificial Intelligence, Machine Learning, Generative AI, and Web Development.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

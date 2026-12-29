@@ -54,6 +54,7 @@ export default function Hero() {
             transition={{ duration: 0.4 }}
             className="text-4xl sm:text-6xl lg:text-7xl font-bold font-outfit tracking-tight mb-3 leading-[1.1]"
           >
+            <span className="sr-only">{CV_DATA.name} — </span>
             <span className="bg-linear-to-r from-sapphire via-white to-amethyst bg-clip-text text-transparent whitespace-pre-line">
               {CV_DATA.hero.title}
             </span>
