@@ -117,15 +117,15 @@ export default function Hero() {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.3 }}
-              className="relative w-[180px] sm:w-[220px]"
+              className="relative w-45 sm:w-55"
             >
               <Image
                 src="/Firefly.png"
-                alt="Hero Icon"
+                alt="Imam Bari Setiawan - Data Scientist and Full-Stack Developer"
                 width={512}
                 height={768}
                 priority
-                className="w-full h-auto max-h-[260px] sm:max-h-[300px] object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]"
+                className="w-full h-auto max-h-65 sm:max-h-75 object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]"
               />
             </motion.div>
           </div>
@@ -137,7 +137,7 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.9, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="relative w-[260px] xl:w-[310px] 2xl:w-[340px] flex items-center justify-center"
+            className="relative w-65 xl:w-77.5 2xl:w-85 flex items-center justify-center"
           >
             <motion.div
               animate={{ y: [-8, 8, -8] }}
@@ -146,11 +146,11 @@ export default function Hero() {
             >
               <Image
                 src="/Firefly.png"
-                alt="Hero Icon"
+                alt="Imam Bari Setiawan - Data Scientist and Full-Stack Developer"
                 width={512}
                 height={768}
                 priority
-                className="w-full h-auto max-h-[440px] object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]"
+                className="w-full h-auto max-h-110 object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]"
               />
             </motion.div>
           </motion.div>

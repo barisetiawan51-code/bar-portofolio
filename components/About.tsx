@@ -11,8 +11,8 @@ export default function About() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         {/* Left Column: Avatar Photo */}
         <div className="lg:col-span-5 flex justify-center lg:justify-start">
-          <div className="relative w-full max-w-[430px] sm:max-w-[480px] flex items-center justify-center">
-            <div className="relative aspect-[4/5] w-full flex items-end justify-center overflow-hidden [mask-image:linear-gradient(to_bottom,black_60%,transparent_98%)] [-webkit-mask-image:linear-gradient(to_bottom,black_60%,transparent_98%)]">
+          <div className="relative w-full max-w-107.5 sm:max-w-120 flex items-center justify-center">
+            <div className="relative aspect-4/5 w-full flex items-end justify-center overflow-hidden mask-[linear-gradient(to_bottom,black_60%,transparent_98%)] [-webkit-mask-image:linear-gradient(to_bottom,black_60%,transparent_98%)]">
               <Image
                 src="/hero_photo.png"
                 alt={CV_DATA.name}

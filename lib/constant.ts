@@ -1,3 +1,6 @@
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://imambarisetiawan.is-a.dev";
+
 export const CV_DATA = {
   name: "Imam Bari Setiawan",
   firstName: "Imam",
