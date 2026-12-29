@@ -49,9 +49,9 @@ export default function Hero() {
 
           {/* Title */}
           <motion.h1
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4 }}
+            transition={{ duration: 0.4 }}
             className="text-4xl sm:text-6xl lg:text-7xl font-bold font-outfit tracking-tight mb-3 leading-[1.1]"
           >
             <span className="bg-linear-to-r from-sapphire via-white to-amethyst bg-clip-text text-transparent whitespace-pre-line">
@@ -114,9 +114,9 @@ export default function Hero() {
           {/* Mobile Avatar View (Centered below buttons on smaller screens) */}
           <div className="lg:hidden mt-6 sm:mt-8 mb-2 sm:mb-4 flex justify-center w-full">
             <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
+              initial={false}
               animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.7, delay: 0.3 }}
+              transition={{ duration: 0.5 }}
               className="relative w-45 sm:w-55"
             >
               <Image
@@ -125,6 +125,7 @@ export default function Hero() {
                 width={512}
                 height={768}
                 priority
+                sizes="(max-width: 640px) 180px, 220px"
                 className="w-full h-auto max-h-65 sm:max-h-75 object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]"
               />
             </motion.div>
@@ -134,9 +135,9 @@ export default function Hero() {
         {/* Right Side Empty Space: Desktop Icon Placement (Centered in right area) */}
         <div className="hidden lg:flex absolute right-0 top-0 bottom-0 w-[42%] pointer-events-none select-none items-center justify-center">
           <motion.div
-            initial={{ opacity: 0, scale: 0.9, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
+            transition={{ duration: 0.5 }}
             className="relative w-65 xl:w-77.5 2xl:w-85 flex items-center justify-center"
           >
             <motion.div
@@ -150,6 +151,7 @@ export default function Hero() {
                 width={512}
                 height={768}
                 priority
+                sizes="(max-width: 1280px) 260px, 340px"
                 className="w-full h-auto max-h-110 object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]"
               />
             </motion.div>

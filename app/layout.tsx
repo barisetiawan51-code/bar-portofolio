@@ -8,11 +8,13 @@ import "./globals.css";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
 });
 
 const outfit = Outfit({
   subsets: ["latin"],
   variable: "--font-outfit",
+  display: "swap",
 });
 
 const SEO_TITLE = `${CV_DATA.name} — ${CV_DATA.title} | Bar. Portofolio`;

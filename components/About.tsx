@@ -17,8 +17,6 @@ export default function About() {
                 src="/hero_photo.png"
                 alt={CV_DATA.name}
                 fill
-                priority
-                unoptimized
                 sizes="(max-width: 640px) 430px, 480px"
                 className="object-cover object-top"
               />
