@@ -1,6 +1,6 @@
 # Imam Bari Setiawan — Portfolio Website
 
-Personal portfolio website for **Imam Bari Setiawan** (*Data Scientist & Full-Stack Developer*), showcasing projects in Machine Learning, Generative AI (RAG), Data Engineering, and Full-Stack Web Development.
+Personal portfolio website for **Imam Bari Setiawan** (*Data Scientist & Full-Stack Developer*), showcasing projects in Artificial Intelligence, Machine Learning, Generative AI (RAG), Data Engineering, and Full-Stack Web Development.
 
 🌐 **Live URL:** [https://imambarisetiawan.is-a.dev](https://imambarisetiawan.is-a.dev)
 
@@ -13,13 +13,15 @@ Personal portfolio website for **Imam Bari Setiawan** (*Data Scientist & Full-St
 - **Icons:** Lucide React & React Icons
 - **Analytics:** Vercel Analytics
 
-## SEO & Search Engine Features
+## SEO, Accessibility & Performance Features
 
 - **Centralized Site URL:** Configured via `SITE_URL` in `lib/constant.ts` (supports `NEXT_PUBLIC_SITE_URL` override, defaulting to `https://imambarisetiawan.is-a.dev`).
-- **Metadata & Social Cards:** Full `Metadata` configuration in `app/layout.tsx` (title template, description, keywords, canonical URL, Open Graph, Twitter Card, and Google Search Console verification).
+- **On-Page Metadata & Social Cards:** Full `Metadata` configuration in `app/layout.tsx` (`Imam Bari Setiawan | Data Scientist & Full-Stack Developer`, meta description, canonical URL, keywords, `robots`, Open Graph, Twitter Card, and Google Search Console verification).
 - **Dynamic OG & Twitter Images:** Generated at build time via `app/opengraph-image.tsx` and `app/twitter-image.tsx`.
 - **Structured Data (JSON-LD):** Schema.org `@graph` (`Person`, `WebSite`, `ProfilePage`, and `ItemList` of portfolio projects) in `app/page.tsx`.
 - **Crawlability:** Dynamic `app/robots.ts` (`/robots.txt`) and `app/sitemap.ts` (`/sitemap.xml`).
+- **Semantic HTML & Accessibility:** Proper `<header>`, `<nav>`, `<main>`, `<section>`, and `<footer>` landmarks, logical `H1`–`H3` heading hierarchy, descriptive `alt` text, and `aria-label` attributes on icon-only controls.
+- **Performance Optimization:** `display: "swap"` on Google Fonts (`Inter` & `Outfit`), compressed `marble-texture.webp` background asset, immediate Hero LCP rendering (`initial={false}` with responsive `sizes`), and lazy loading for below-the-fold project images.
 
 ## Project Structure
 
@@ -35,7 +37,7 @@ Personal portfolio website for **Imam Bari Setiawan** (*Data Scientist & Full-St
 ├── components/              # UI sections (Navbar, Hero, About, ProjectPorto, Skills, EducationAwards, Footer)
 ├── lib/
 │   └── constant.ts          # Portfolio content (CV_DATA) and SITE_URL configuration
-└── public/                  # Static assets, CNAME, and Google verification file
+└── public/                  # Static assets, WebP textures, CNAME, and Google verification file
 ```
 
 ## Getting Started
